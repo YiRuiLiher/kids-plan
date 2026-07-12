@@ -1,0 +1,6 @@
+{
+  "name": "Kids Daily Schedule",
+  "description": "A beautiful, printable daily schedule maker for kids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

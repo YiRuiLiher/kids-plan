@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .kid-font {
+    font-family: "Nunito", "Comic Sans MS", "Chalkboard SE", "Comic Neue", sans-serif;
+  }
+  
+  .a4-landscape {
+    width: 297mm;
+    height: 210mm;
+    background-color: white;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 8mm 6mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+  
+  body {
+    background-color: white;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  
+  .a4-landscape {
+    width: 297mm !important;
+    height: 210mm !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 8mm 6mm !important;
+    border: none !important;
+    overflow: hidden !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
